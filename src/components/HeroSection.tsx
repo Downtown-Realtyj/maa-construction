@@ -66,7 +66,7 @@ export function HeroSection() {
           className="aspect-4/3 w-full rounded-md object-cover sm:aspect-16/11 lg:aspect-4/5"
         />
         <figcaption className="mt-3 text-[12px] text-muted">
-          Illustrative photograph — transmission infrastructure, eastern India.
+          Illustrative photograph
         </figcaption>
       </figure>
     </section>
