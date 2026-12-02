@@ -63,6 +63,7 @@ export function HeroSection() {
           alt="High-voltage transmission towers crossing farmland in morning haze"
           width={928}
           height={1152}
+          draggable={false}
           className="aspect-4/3 w-full rounded-md object-cover sm:aspect-16/11 lg:aspect-4/5"
         />
         <figcaption className="mt-3 text-[12px] text-muted">

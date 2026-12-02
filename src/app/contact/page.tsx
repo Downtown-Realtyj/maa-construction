@@ -27,7 +27,7 @@ export function ContactPage() {
         </div>
       </section>
     </main>
-  )
-}
+  );
+};
 
-export default ContactPage
+export default ContactPage;

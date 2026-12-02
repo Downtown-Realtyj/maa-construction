@@ -36,7 +36,7 @@ export function CompanyIntroSection() {
           <p className="mt-5 text-[16px] leading-relaxed text-muted">
             The firm undertakes civil construction, road and bridge works,
             power and electrical infrastructure, and the supply of skilled
-            and unskilled manpower — coordinating resources around the
+            and unskilled manpower, coordinating resources around the
             specific requirements of each assignment.
           </p>
 

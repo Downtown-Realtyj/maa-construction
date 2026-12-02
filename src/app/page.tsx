@@ -13,7 +13,7 @@ export interface HomeProps {
 }
 
 export default function Home({
-  registrationsVerified = false,
+  registrationsVerified = true,
   referenceApproved = false,
 }: HomeProps) {
   return (

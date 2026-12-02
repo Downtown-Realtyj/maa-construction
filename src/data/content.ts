@@ -1,4 +1,4 @@
-export type Page = 'home' | 'about' | 'services' | 'capabilities' | 'experience' | 'contact'
+export type Page = 'home' | 'about' | 'services' | 'capabilities' | 'experience' | 'contact';
 
 export const IMAGES = {
   transmission: '/transmission.webp',
@@ -17,7 +17,7 @@ export const CONTACT = {
   email: 'dhananjay.kmr5003@gmail.com',
   location: 'Patna, Bihar, India',
   proprietor: 'Dhananjay Kumar',
-}
+};
 
 export type Service = {
   id: string
@@ -27,7 +27,7 @@ export type Service = {
   scope: string[]
   image: string
   icon: 'building' | 'route' | 'factory' | 'pole' | 'zap' | 'construction' | 'hardhat'
-}
+};
 
 export const SERVICES: Service[] = [
   {
@@ -108,4 +108,4 @@ export const REGISTRATIONS = [
   { code: 'RCD', name: 'Road Construction Department, Government of Bihar', domain: 'Roads' },
   { code: 'NBPDCL', name: 'North Bihar Power Distribution Company Limited', domain: 'Power distribution' },
   { code: 'SBPDCL', name: 'South Bihar Power Distribution Company Limited', domain: 'Power distribution' },
-]
+];

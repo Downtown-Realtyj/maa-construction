@@ -1,5 +1,5 @@
-import Link from 'next/link'
-import { ArrowRight, FileText } from 'lucide-react'
+import Link from 'next/link';
+import { ArrowRight, FileText } from 'lucide-react';
 
 import { Label } from '../components/ui/Button';
 import { REGISTRATIONS } from '../data/content';
@@ -15,8 +15,8 @@ function DetailRow({ label, value }: { label: string; value: string }) {
       <dt className="text-muted">{label}</dt>
       <dd className="font-medium text-evergreen">{value}</dd>
     </div>
-  )
-}
+  );
+};
 
 export function ExperienceSection({
   registrationsVerified = false,
@@ -118,5 +118,5 @@ export function ExperienceSection({
         </div>
       </div>
     </section>
-  )
-}
+  );
+};

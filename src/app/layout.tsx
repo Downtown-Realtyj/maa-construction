@@ -13,7 +13,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Maa Construction",
-  description: "Maa Construction, based in Patna, delivers civil construction, roads and bridges, power and electrical infrastructure, and skilled and unskilled manpower supply.",
+  description: "Maa Construction delivers civil construction, roads and bridges, power and electrical infrastructure, and skilled and unskilled manpower supply.",
    keywords: [
     'Maa Construction',
     'Maa Construction Patna',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Maa Construction - Infrastructure built with purpose",
-    description: "Looking for property in Patna, Bihar? Explore verified residential plots, commercial spaces, and luxury 2BHK/3BHK flats across Bihar & Delhi NCR. Best real estate services.",
+    description: "Maa Construction delivers civil construction, roads and bridges, power and electrical infrastructure, and skilled and unskilled manpower supply.",
     url: "https://maaconstruction.net",
     siteName: "Maa Construction",
     images: [ 

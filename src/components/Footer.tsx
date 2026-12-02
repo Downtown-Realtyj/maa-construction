@@ -18,9 +18,7 @@ export function SiteFooter() {
     <footer className="bg-evergreen text-ivory">
       <div className="mx-auto grid max-w-300 grid-cols-1 gap-12 px-5 pb-10 pt-16 sm:px-8 md:grid-cols-12 md:gap-8">
         <div className="md:col-span-4">
-          <Link href="/" aria-label="Maa Construction — home">
-            <Logo tone="light" />
-          </Link>
+          <Logo tone="light" />
 
           <p className="mt-6 max-w-[320px] text-[14px] leading-relaxed text-ivory/70">
             An infrastructure development and construction firm based in Patna, Bihar, working across civil, power and electrical infrastructure,
