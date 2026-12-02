@@ -9,7 +9,6 @@ const LINKS: { page: Page; label: string }[] = [
   { page: 'about', label: 'About Us' },
   { page: 'services', label: 'Our Services' },
   { page: 'capabilities', label: 'Infrastructure Capabilities' },
-  { page: 'experience', label: 'Registrations & Experience' },
   { page: 'contact', label: 'Contact Us' },
 ];
 

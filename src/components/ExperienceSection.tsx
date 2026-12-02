@@ -87,8 +87,7 @@ export function ExperienceSection({
               Manpower supply to multiple sites
             </p>
             <p className="mt-2 text-[14px] leading-relaxed text-muted">
-              A manpower-supply assignment for a private infrastructure company
-              — not a government civil-construction project.
+              A manpower-supply assignment for a private infrastructure company, not a government civil-construction project.
             </p>
 
             <dl className="mt-6 space-y-3 border-t border-stone pt-5 text-[14px]">
@@ -107,13 +106,13 @@ export function ExperienceSection({
               )}
             </dl>
 
-            <Link
+            {/*<Link
               href="/experience"
               className="mt-auto inline-flex items-center justify-start gap-2 pt-8 text-[14px] font-medium text-brass-ink transition-colors hover:text-evergreen"
             >
               View registrations & experience
               <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-            </Link>
+            </Link>*/}
           </article>
         </div>
       </div>

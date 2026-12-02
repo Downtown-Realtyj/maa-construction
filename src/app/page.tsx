@@ -14,7 +14,7 @@ export interface HomeProps {
 
 export default function Home({
   registrationsVerified = true,
-  referenceApproved = false,
+  referenceApproved = true,
 }: HomeProps) {
   return (
     <div className="min-h-full bg-ivory font-sans text-graphite">
