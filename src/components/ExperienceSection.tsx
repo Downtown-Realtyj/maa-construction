@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import { ArrowRight, FileText } from 'lucide-react';
+// import Link from 'next/link';
+import { FileText } from 'lucide-react';
 
 import { Label } from '../components/ui/Button';
 import { REGISTRATIONS } from '../data/content';

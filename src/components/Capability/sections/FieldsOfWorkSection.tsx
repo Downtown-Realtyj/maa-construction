@@ -29,7 +29,7 @@ export function FieldsOfWorkSection() {
                   className="aspect-3/2 w-full rounded-md object-cover"
                 />
                 <figcaption className="mt-3 text-[12px] text-muted">
-                  Illustrative photograph — not a Maa Construction project.
+                  Illustrative photograph
                 </figcaption>
               </figure>
 

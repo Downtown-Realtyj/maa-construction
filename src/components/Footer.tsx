@@ -3,6 +3,7 @@ import { io } from 'next/cache';
 import Link from 'next/link';
 import { Logo } from './ui/Logo';
 import { CONTACT, SERVICES, type Page } from '../data/content';
+import { footerLinks } from '../utils/footerConstant';
 
 const LINKS: { page: Page; label: string }[] = [
   { page: 'home', label: 'Home' },
@@ -23,6 +24,22 @@ export function SiteFooter() {
             An infrastructure development and construction firm based in Patna, Bihar, working across civil, power and electrical infrastructure,
             and manpower supply since 2006.
           </p>
+
+          <ul className="mt-6 flex gap-4">
+            {footerLinks.map((link) => (
+              <li key={link.title}>
+                <a
+                  href={link.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-ivory/75 hover:text-ivory"
+                  aria-label={link.label}
+                >
+                  {link.icon({ size: 24, className: "h-6 w-6" })}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="md:col-span-2">
