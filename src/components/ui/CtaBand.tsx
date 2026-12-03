@@ -1,10 +1,10 @@
-import { Button } from './Button';
-import { CONTACT } from '../../data/content';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
+import { base} from './Button';
 
 export function CtaBand({
   heading = "Let's build what comes next.",
   body = 'Have an infrastructure, construction, electrical or manpower requirement? Connect with Maa Construction to discuss your project.',
-  onContact,
 }: {
   heading?: string
   body?: string
@@ -20,12 +20,10 @@ export function CtaBand({
         <div className="flex flex-col justify-end md:col-span-5">
           <p className="text-[16px] leading-relaxed text-ivory/75 sm:text-[17px]">{body}</p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-            <Button variant="brass" arrow onClick={onContact} className="group">
+            <Link href="/contact" className={base + ' h-12 rounded-md bg-brass px-6 text-[15px] text-evergreen hover:bg-[#c7a96d]'}>
               Get in Touch
-            </Button>
-            <a href={CONTACT.phoneHref} className="text-[15px] text-ivory/80 underline-offset-4 hover:text-ivory hover:underline">
-              {CONTACT.phone}
-            </a>
+              <ArrowRight className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5" strokeWidth={1.75} />
+            </Link>
           </div>
         </div>
       </div>

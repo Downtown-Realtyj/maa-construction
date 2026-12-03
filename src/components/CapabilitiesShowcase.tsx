@@ -25,7 +25,7 @@ export function CapabilitiesShowcase() {
 
           <p className="self-end text-[16px] leading-relaxed text-ivory/70 lg:col-span-5 lg:col-start-8">
             From the civil structure to the electrical yard and the people on
-            site — scope that often sits with several contractors can be
+            site, scope that often sits with several contractors can be
             coordinated through one.
           </p>
         </div>

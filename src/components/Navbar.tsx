@@ -1,12 +1,11 @@
-
-'use client'
+'use client';
 
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { Logo } from './ui/Logo';
-import { CONTACT, type Page } from '../data/content';
+import { type Page } from '../data/content';
 
 const NAV: { page: Page; label: string; href: string }[] = [
   { page: 'home', label: 'Home', href: '/' },
@@ -27,13 +26,7 @@ export function SiteHeader() {
         ? pathname === '/'
         : pathname === href || pathname.startsWith(`${href}/`)
 
-    // Capabilities is also considered part of Services
-    const isCapabilities =
-      page === 'services' &&
-      (pathname === '/capabilities' ||
-        pathname.startsWith('/capabilities/'))
-
-    return matchesPath || isCapabilities
+    return matchesPath
   }
 
   return (
@@ -74,12 +67,14 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
 
           {/* Desktop CTA */}
-          <Link
-            href="/contact"
-            className="hidden h-10 items-center justify-center rounded-md bg-evergreen px-5 text-[14px] font-medium text-ivory transition-colors duration-200 hover:bg-evergreen/90 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-evergreen sm:inline-flex"
+          <a
+            href="https://drive.google.com/file/d/1IktEdzxD3XXF6YyhjOeZvEIpcy0XGIUu/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex h-11 w-full items-center justify-center rounded-md bg-evergreen px-5 text-[14px] font-medium text-ivory transition-colors duration-200 hover:bg-evergreen/90"
           >
-            Discuss a Project
-          </Link>
+            Download Brochure
+          </a>
 
           {/* Mobile Menu Toggle */}
           <button
@@ -140,19 +135,13 @@ export function SiteHeader() {
 
           {/* Mobile CTA */}
           <div className="mx-auto max-w-300 px-5 pb-6 sm:px-8">
-            <Link
-              href="/contact"
-              onClick={() => setOpenForPath(null)}
+            <a
+              href="https://drive.google.com/file/d/1IktEdzxD3XXF6YyhjOeZvEIpcy0XGIUu/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex h-11 w-full items-center justify-center rounded-md bg-evergreen px-5 text-[14px] font-medium text-ivory transition-colors duration-200 hover:bg-evergreen/90"
             >
-              Discuss a Project
-            </Link>
-
-            <a
-              href={CONTACT.phoneHref}
-              className="mt-4 block text-center text-[14px] text-muted transition-colors hover:text-evergreen"
-            >
-              {CONTACT.phone}
+              Download Brochure
             </a>
           </div>
         </nav>

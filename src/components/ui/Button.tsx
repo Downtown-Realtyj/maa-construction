@@ -3,12 +3,12 @@ import { ArrowRight } from 'lucide-react';
 
 type Variant = 'primary' | 'brass' | 'outline' | 'outline-light' | 'link' | 'link-light'
 
-const base =
+export const base =
   'inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-[background-color,color,border-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60'
 
 const variants: Record<Variant, string> = {
   primary: 'h-12 rounded-[6px] bg-evergreen px-6 text-[15px] text-ivory hover:bg-evergreen-soft',
-  brass: 'h-12 rounded-[6px] bg-brass px-6 text-[15px] text-evergreen hover:bg-[#c7a96d]',
+  brass: 'h-12 rounded-md bg-brass px-6 text-[15px] text-evergreen hover:bg-[#c7a96d]',
   outline: 'h-12 rounded-[6px] border border-evergreen/30 px-6 text-[15px] text-evergreen hover:border-evergreen hover:bg-evergreen/5',
   'outline-light': 'h-12 rounded-[6px] border border-ivory/30 px-6 text-[15px] text-ivory hover:border-ivory hover:bg-ivory/5',
   link: 'group text-[14px] text-evergreen underline-offset-4 hover:underline',

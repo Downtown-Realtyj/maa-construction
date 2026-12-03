@@ -2,15 +2,15 @@ import { Suspense } from 'react';
 import { io } from 'next/cache';
 import Link from 'next/link';
 import { Logo } from './ui/Logo';
-import { CONTACT, SERVICES, type Page } from '../data/content';
+import { CONTACT, SERVICES } from '../data/content';
 import { footerLinks } from '../utils/footerConstant';
 
-const LINKS: { page: Page; label: string }[] = [
-  { page: 'home', label: 'Home' },
-  { page: 'about', label: 'About Us' },
-  { page: 'services', label: 'Our Services' },
-  { page: 'capabilities', label: 'Infrastructure Capabilities' },
-  { page: 'contact', label: 'Contact Us' },
+const LINKS: { href: string; label: string }[] = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About Us' },
+  { href: '/services', label: 'Our Services' },
+  { href: '/capabilities', label: 'Infrastructure Capabilities' },
+  { href: '/contact', label: 'Contact Us' },
 ];
 
 export function SiteFooter() {
@@ -46,8 +46,8 @@ export function SiteFooter() {
           <h3 className="text-[12px] font-semibold uppercase tracking-[0.16em] text-brass">Company</h3>
           <ul className="mt-5 space-y-3">
             {LINKS.map((l) => (
-              <li key={l.page}>
-                <Link href={`/${l.page}`} className="text-left text-[14px] text-ivory/75 transition-colors duration-150 hover:text-ivory">
+              <li key={l.href}>
+                <Link href={l.href} className="text-left text-[14px] text-ivory/75 transition-colors duration-150 hover:text-ivory">
                   {l.label}
                 </Link>
               </li>
